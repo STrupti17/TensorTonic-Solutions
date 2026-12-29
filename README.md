@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Implement Adam Optimizer Step](https://www.tensortonic.com/problems/adam-optimizer?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vectorized Adam optimizer step in NumPy with first and second moments, bias correction, and elementwise parameter updates. |
+| [Backpropagate Through a Scalar Neuron](https://www.tensortonic.com/problems/autograd-l04-neuron-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate one tanh neuron and manually propagate an upstream gradient to its inputs, weights, and bias. |
 | [Differentiate a Tanh Activation](https://www.tensortonic.com/problems/autograd-l04-tanh-forward-backward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate scalar tanh and manually combine its local derivative with an upstream gradient. |
 | [Implement Cross-Entropy Loss](https://www.tensortonic.com/problems/cross-entropy-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute multiclass cross-entropy loss from class probabilities and integer labels with stable logarithms. |
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
